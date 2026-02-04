@@ -1,3 +1,35 @@
+// Canvas Blocker & Firefox privacy.resistFingerprinting Detector
+// (c) 2018 JOHN OZBAY // CRYPT.EE // MIT License
+function isCanvasBlocked() {
+  let blocked = false;
+  let testCanvas = document.createElement("canvas");
+  let ctx = testCanvas.getContext("2d");
+
+  if (ctx) {
+    let imageData = ctx.createImageData(1, 1);
+    let originalImageData = imageData.data;
+
+    originalImageData[0] = 128;
+    originalImageData[1] = 128;
+    originalImageData[2] = 128;
+    originalImageData[3] = 255;
+
+    ctx.putImageData(imageData, 1, 1);
+
+    try {
+      let checkData = ctx.getImageData(1, 1, 1, 1).data;
+      if (originalImageData[0] !== checkData[0] && originalImageData[1] !== checkData[1]) {
+        blocked = true;
+      }
+    } catch (error) {
+      blocked = true;
+    }
+  } else {
+    blocked = true;
+  }
+  return blocked;
+}
+
 // Get elements from the DOM
 const canvas = document.getElementById('drawingCanvas');
 const ctx = canvas.getContext('2d');
@@ -148,6 +180,12 @@ submitButton.addEventListener('click', async () => {
 
 // Submit the drawing and message to Discord Webhook
 submitButton.addEventListener('click', async () => {
+  // Check if canvas access is blocked by browser privacy settings
+  if (isCanvasBlocked()) {
+    alert('Canvas data access is blocked by your browser. Please disable canvas fingerprinting protection or check your browser privacy settings and try again!');
+    return;
+  }
+
   const imageData = canvas.toDataURL(); // Get canvas data as base64 image
   const message = messageInput.value.trim();
 
