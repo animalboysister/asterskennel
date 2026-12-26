@@ -111,6 +111,16 @@ Select all that apply.
 
 ## The community
 
+[checkbox media] What kinds of media do you engage with?
+Select all that apply.
+- Artwork
+- Non-fiction writing
+- Fiction writing
+- Podcasts
+- Videos
+- Music
+- Other: ___
+
 [radio part_of_community] Do you consider yourself part of the zoo community?
 - Yes
 - No
@@ -126,6 +136,7 @@ Select all that apply.
 - More than 5 years
 
 [checkbox find_community] How did you first find the community?
+(only if part_of_community = Yes | Other)
 Select all that apply.
 - Search engine
 - Social media
@@ -134,6 +145,7 @@ Select all that apply.
 - Other: ___
 
 [radio interaction_frequency] How often do you interact with the community?
+(only if part_of_community = Yes | Other)
 - Daily
 - A few times a week
 - About once a week 
@@ -141,17 +153,8 @@ Select all that apply.
 - Once a month or less
 - I lurk but don't interact
 
-[checkbox media] What kinds of media do you engage with?
-Select all that apply.
-- Artwork
-- Non-fiction writing
-- Fiction writing
-- Podcasts
-- Videos
-- Music
-- Other: ___
-
 [checkbox platforms] What online platforms do you use to interact with the community?
+(only if part_of_community = Yes | Other)
 Select all that apply.
 - Twitter (X)
 - Discord
@@ -163,9 +166,11 @@ Select all that apply.
 - Other: ___
 
 [scale welcomeness] How welcome do you feel in the community spaces you use?
+(only if part_of_community = Yes | Other)
 Where 1 is not at all welcome and 5 is very welcome.
 
 [scale drama] How often do arguments or drama put you off taking part?
+(only if part_of_community = Yes | Other)
 Where 1 is never and 5 is very often.
 
 ## Wellbeing and support
