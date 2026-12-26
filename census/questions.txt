@@ -1,0 +1,417 @@
+# 2027 Zoo Community Census
+
+Welcome to the **2027 Zoo Community Census!** This is a short, anonymous survey to help us better understand how the zoo community is changing, spot who might be getting left out, and make better decisions about where things are going!
+
+**Every question is optional.** Skip anything you'd rather not answer. We don't ask for your name or email and your answers are stored anonymously in a database that only the organizers of the census can access.
+
+Once completed, the results will be published in the **Zooey Dot Pub magazine**. Only aggregate results are published, never any individual responses or a combination of answers that can personally identify you.
+
+If you have any questions about this census, please reach out to me at **aster@zoolandia.org**. Thank you for taking the time to help to participate!
+
+## Your attraction
+
+[checkbox terms] What terms do you use to describe your attraction to animals?
+Select all that apply.
+- Zoo
+- Zoophile
+- Zoosexual
+- Other: ___
+
+[radio time_aware_of_attraction] How long have you been aware of your attraction to animals?
+- Less than a month
+- 1–6 months
+- 6–12 months
+- 1–2 years
+- 3–5 years
+- More than 5 years
+
+[scale romantic_strength_animals] How strong is your **romantic** attraction to **animals**?
+Where 1 is not at all strong and 5 is very strong.
+- I don't experience romantic attraction to animals
+
+[checkbox romantic_labels_animals] How would you describe your **romantic** feelings towards **animals**?
+Select all that apply.
+- Heteroromantic
+- Homoromantic
+- Biromantic
+- Panromantic
+- Aromantic
+- Other: ___
+
+[scale sexual_strength_animals] How strong is your **sexual** attraction to **animals**?
+Where 1 is not at all strong and 5 is very strong.
+- I don't experience sexual attraction to animals
+
+[checkbox sexual_labels_animals] How would you describe your **sexual** feelings towards **animals**?
+Select all that apply.
+- Heterosexual
+- Homosexual
+- Bisexual
+- Pansexual
+- Asexual
+- Other: ___
+
+[radio attraction_to_humans] Are you also attracted to humans?
+- Yes
+- No
+- Other: ___
+
+[scale romantic_strength_humans] How strong is your **romantic** attraction to **humans**?
+(only if attraction_to_humans = Yes | Other)
+Where 1 is not at all strong and 5 is very strong.
+- I don't experience romantic attraction to humans
+
+[checkbox romantic_labels_humans] How would you describe your **romantic** feelings towards **humans**?
+(only if attraction_to_humans = Yes | Other)
+Select all that apply.
+- Heteroromantic
+- Homoromantic
+- Biromantic
+- Panromantic
+- Aromantic
+- Other: ___
+
+[scale sexual_strength_humans] How strong is your **sexual** attraction to **humans**?
+(only if attraction_to_humans = Yes | Other)
+Where 1 is not at all strong and 5 is very strong.
+- I don't experience sexual attraction to humans
+
+[checkbox sexual_labels_humans] How would you describe your **sexual** feelings towards **humans**?
+(only if attraction_to_humans = Yes | Other)
+Select all that apply.
+- Heterosexual
+- Homosexual
+- Bisexual
+- Pansexual
+- Asexual
+- Other: ___
+
+[checkbox species_of_attraction] What kinds of animals are you attracted to?
+Select all that apply.
+- Canines (dogs, wolves, foxes, etc.)
+- Felines (cats, lions, tigers, etc.)
+- Equines (horses, donkeys, zebras, etc.)
+- Ungulates (cows, goats, deer, etc.)
+- Rodents (rats, mice, squirrels, etc.)
+- Birds (parrots, chickens, seagulls, etc.)
+- Reptiles (snakes, lizards, turtles, etc.)
+- Invertebrates (insects, spiders, mollusks, etc.)
+- Fictional or anthropomorphic animals
+- Other: ___
+
+[checkbox view_of_attraction] How do you think of your attraction to animals?
+- A sexual orientation
+- A romantic orientation
+- A part of my identity
+- A paraphilia
+- A kink or fetish
+- An attachment or bond
+- A condition or disorder
+- Other: ___
+
+## The community
+
+[radio part_of_community] Do you consider yourself part of the zoo community?
+- Yes
+- No
+- Other: ___
+
+[radio time_in_community] How long have you been part of the community?
+(only if part_of_community = Yes | Other)
+- Less than a month
+- 1–6 months
+- 6–12 months
+- 1–2 years
+- 3–5 years
+- More than 5 years
+
+[checkbox find_community] How did you first find the community?
+Select all that apply.
+- Search engine
+- Social media
+- Forums or websites
+- A friend or partner
+- Other: ___
+
+[radio interaction_frequency] How often do you interact with the community?
+- Daily
+- A few times a week
+- About once a week 
+- A few times a month
+- Once a month or less
+- I lurk but don't interact
+
+[checkbox media] What kinds of media do you engage with?
+Select all that apply.
+- Artwork
+- Non-fiction writing
+- Fiction writing
+- Podcasts
+- Videos
+- Music
+- Other: ___
+
+[checkbox platforms] What online platforms do you use to interact with the community?
+Select all that apply.
+- Twitter (X)
+- Discord
+- Matrix
+- Telegram
+- Signal
+- Mastodon
+- Forums
+- Other: ___
+
+[scale welcomeness] How welcome do you feel in the community spaces you use?
+Where 1 is not at all welcome and 5 is very welcome.
+
+[scale drama] How often do arguments or drama put you off taking part?
+Where 1 is never and 5 is very often.
+
+## Wellbeing and support
+
+[scale life_satisfaction] How satisfied are you with your life overall?
+Where 1 is not at all satisfied and 5 is very satisfied.
+
+[checkbox people_aware_of_attraction] Who in your life knows about your attraction to animals?
+Select all that apply.
+- Partner
+- Family
+- Friends
+- No one
+- Other: ___
+
+[scale support] Can you ask others in your life for support when you need it?
+Where 1 is not at all and 5 is very much.
+
+[checkbox support_barriers] What has made it hard to find support?
+Select all that apply.
+- Fear of being judged or misunderstood
+- Fear of being outed or reported
+- Lack of people to turn to
+- Not knowing where to look for support
+- Nothing has made it hard
+- Other: ___
+
+[paragraph wanted_support] What kinds of support do you wish existed?
+
+[scale lack_companionship] How often do you feel a lack of companionship?
+Where 1 is never and 5 is very often.
+
+[scale isolation] How often do you feel isolated from others?
+Where 1 is never and 5 is very often.
+
+[scale stigma] How much does stigma affect your everyday life?
+Where 1 is not at all and 5 is very much.
+
+## Your identity
+
+[radio age] How old are you?
+- 18–20
+- 21–25
+- 26–30
+- 31–35
+- 36–40
+- 41–45
+- 46–50
+- 51 or older
+
+[checkbox gender] How would you describe your gender?
+Choose any words that fit.
+- Woman
+- Man
+- Non-binary
+- Agender
+- Genderqueer or genderfluid
+- Questioning
+- Other: ___
+
+[radio trans] Do you consider yourself to be trans?
+- Yes
+- No
+- Unsure or questioning
+- Other: ___
+
+[checkbox disability] Do you identify as neurodivergent or disabled?
+Select all that apply.
+- Neurodivergent
+- Disabled
+- Neither
+- Other: ___
+
+[checkbox veg] Do you identify as vegetarian or vegan?
+Select all that apply.
+- Vegetarian
+- Vegan
+- Neither
+- Other: ___
+
+[checkbox animal_identity] Do you identify with any of these animal-related identities?
+Select all that apply.
+- Furry
+- Therian
+- Otherkin
+- None of the above
+- Other: ___
+
+[radio animal_identity_attraction] Do you feel attracted to the animal form of your own fursona, theriotype, or kintype?
+(only if animal_identity = Furry | Therian | Otherkin | Other)
+- Yes
+- No
+- Unsure
+- Other: ___
+
+[radio animal_identity_relation] Does your therian, kin or furry identity affect how you experience your attraction to animals?
+(only if animal_identity = Furry | Therian | Otherkin | Other)
+- Yes
+- No
+- Unsure
+- Other: ___
+
+[paragraph animal_identity_relation_explanation] How does your therian, kin or furry identity affect how you experience your attraction to animals?
+(only if animal_identity_relation = Yes | Other)
+
+## Demographics
+
+[checkbox ethnicity] How would you describe your ethnic or cultural background?
+Select all that apply.
+- Black or of African descent
+- Hispanic, Latino, or of Spanish descent 
+- Indigenous or First Nations
+- Middle Eastern or North African
+- Pacific Islander or Native Hawaiian
+- White or of European descent
+- Other: ___
+
+[country country] What country do you currently live in?
+Start typing and choose from the list. If yours isn't there, please type it in full.
+
+[checkbox religion] How would you describe your religious or spiritual beliefs?
+Select all that apply.
+- Atheist, agnostic, or non-religious
+- Buddhist
+- Christian
+- Hindu
+- Jewish
+- Muslim
+- Pagan or neo-pagan
+- Satanist
+- Sikh
+- Spiritual but not religious
+
+[radio political_spectrum] Where would you place your political beliefs on a spectrum from left to right?
+- Far left
+- Left
+- Center-left
+- Center
+- Center-right
+- Right
+- Far right
+- Unsure or don't know
+- Other: ___
+
+[checkbox political_labels] How would you describe your political beliefs?
+Select all that apply.
+- Anarchist
+- Centrist or moderate
+- Communist
+- Conservative
+- Green or environmentalist
+- Libertarian
+- Nationalist
+- Progressive or social democrat
+- Socialist
+- Apolitical
+- Unsure or don't know
+- Other: ___
+
+[radio education] What is the highest level of education you have completed?
+- Some secondary school (not completed)
+- Secondary school (high school or equivalent)
+- Vocational or trade qualification
+- Some university or tertiary study (not completed)
+- Bachelor's degree
+- Master's degree
+- Doctorate
+- Other: ___
+
+[checkbox housing] What is your current housing situation?
+Select all that apply.
+- Own my home
+- Renting or leasing
+- Living with family or friends
+- Unstable or temporary housing
+- Homeless
+- Other: ___
+
+[radio live_with_animals] Do you currently live with or care for any animals?
+- Yes
+- No
+- Other: ___
+
+[checkbox species_lived_with] What kinds of animals do you live with or care for?
+(only if live_with_animals = Yes | Other)
+Select all that apply.
+- Dogs
+- Cats
+- Birds
+- Fish
+- Horses
+- Reptiles
+- Rodents
+- Other: ___
+
+[radio financial_situation] How would you currently describe your household's financial situation?
+- Living comfortably
+- Doing alright
+- Just getting by
+- Finding it difficult
+- Finding it very difficult
+- Other: ___
+
+## The future
+
+[checkbox most_important_issues] Which issues matter most for the community right now?
+Select all that apply.
+- Animal welfare standards
+- Community growth and outreach
+- Public understanding and education
+- Conflict between members
+- Mental health support
+- Stigma and legal risk
+- Other: ___
+
+[scale fetishism_importance] How important is it that the community distances itself from those whose interest in animals is based in sexual fetishism?
+Where 1 is not at all important and 5 is very important.
+
+[scale solidarity_importance] How important is it that the community stands with other stigmatised sexual minorities?
+Where 1 is not at all important and 5 is very important.
+
+[paragraph ideal_future] What would an ideal future look like for you, and what do you think it would take to get there?
+
+[paragraph community_dislikes] What do you dislike about the community, if anything?
+
+[paragraph zoo_meaning] In your own words, what does being a zoo mean to you?
+
+## Feedback
+
+[checkbox census_discovery] How did you find this census?
+- A social media post
+- A friend sent it to me
+- A chat server or group
+- A forum or message board
+- Other: ___
+
+[radio census_length] How did you find the length of the census?
+- Too short
+- About right
+- Too long
+- Other: ___
+
+[radio next_census_willingness] Would you take part in the census again next year?
+- Yes
+- No
+- Unsure
+- Other: ___
+
+[paragraph census_feedback] What would you like to see changed for next year's census?
