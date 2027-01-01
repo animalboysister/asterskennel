@@ -92,6 +92,7 @@ Select all that apply.
 - Felines (cats, lions, tigers, etc.)
 - Equines (horses, donkeys, zebras, etc.)
 - Ungulates (cows, goats, deer, etc.)
+- Cetaceans (dolphins, whales, etc.)
 - Rodents (rats, mice, squirrels, etc.)
 - Birds (parrots, chickens, seagulls, etc.)
 - Reptiles (snakes, lizards, turtles, etc.)
@@ -111,7 +112,7 @@ Select all that apply.
 
 ## The community
 
-[checkbox media] What kinds of media do you engage with?
+[checkbox media] What kinds of zoo media do you engage with?
 Select all that apply.
 - Artwork
 - Non-fiction writing
@@ -180,6 +181,7 @@ Where 1 is not at all satisfied and 5 is very satisfied.
 
 [checkbox people_aware_of_attraction] Who in your life knows about your attraction to animals?
 Select all that apply.
+- Everyone
 - Partner
 - Family
 - Friends
@@ -286,7 +288,7 @@ Select all that apply.
 - Indigenous or First Nations
 - Middle Eastern or North African
 - Pacific Islander or Native Hawaiian
-- White or of European descent
+- White or of European descent  
 - Other: ___
 
 [country country] What country do you currently live in?
